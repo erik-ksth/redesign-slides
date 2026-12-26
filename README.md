@@ -8,6 +8,17 @@ Just ask “Redesign my slides.” The skill now chooses a background for the fi
 
 ## Install
 
+### Ask your agent
+
+Open your project in Codex, Claude Code, Cursor or Google Antigravity. If your agent can run terminal commands, paste this into chat.
+
+```text
+Install the redesign-slides skill for this project from https://github.com/erik-ksth/redesign-slides
+Then verify that you can load the skill and its reference files.
+```
+
+### Install from the terminal
+
 With [Node.js](https://nodejs.org/) and Git installed, open a terminal in your project folder and run
 
 ```sh
@@ -20,7 +31,9 @@ Select your agent and **Project** when prompted. To use the skill across project
 npx skills add erik-ksth/redesign-slides -g
 ```
 
-Start a new session in Codex, Claude Code or Cursor, attach your slides, and ask your agent to use `redesign-slides`.
+### After installation
+
+Start a new chat in the same project, attach your slides and ask “Use redesign-slides to redesign this deck.”
 
 [Update an existing install](#update) · [Try a prompt](#example-prompts) · [Browse releases](https://github.com/erik-ksth/redesign-slides/releases)
 
