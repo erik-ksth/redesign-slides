@@ -4,7 +4,7 @@ Give your AI agent a presentation and ask it to make the main point of each slid
 
 | Before | After |
 | :---: | :---: |
-| [![Original cover with three dark metric cards](docs/hem-and-oak/cover-before.png)](docs/hem-and-oak/cover-before.png) | [![Redesigned cover with a branded orange parcel and the three metrics beneath the headline](docs/hem-and-oak/cover-after.jpg)](docs/hem-and-oak/cover-after.jpg) |
+| [![Hem & Oak cover with an orange parcel and soft window shadows on cream paper](docs/hem-and-oak/cover-before.png)](docs/hem-and-oak/cover-before.png) | [![Redesigned cover with a branded orange parcel and the three metrics beneath the headline](docs/hem-and-oak/cover-after.jpg)](docs/hem-and-oak/cover-after.jpg) |
 
 *Hem & Oak is a fictional home goods brand. Both versions use the same checkout data.*
 
