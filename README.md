@@ -24,6 +24,20 @@ I ran `$redesign-slides` on a five-slide checkout review for Hem & Oak, a fictio
 
 </details>
 
+### Background options
+
+I kept the parcel, type and layout fixed and tried three alternatives to the paper background. Window light puts the parcel on a sunlit table. Torn kraft echoes the packaging, and the postmark suggests a parcel in transit.
+
+| Original paper | Window light |
+| :---: | :---: |
+| [![Orange parcel on lightly textured paper](docs/hem-and-oak/cover-after.jpg)](docs/hem-and-oak/cover-after.jpg) | [![Soft window and leaf shadows falling behind the parcel](docs/hem-and-oak/window-light.jpg)](docs/hem-and-oak/window-light.jpg) |
+| **Torn kraft** | **Postmark** |
+| [![A torn paper edge exposes corrugated cardboard behind the parcel](docs/hem-and-oak/torn-kraft.jpg)](docs/hem-and-oak/torn-kraft.jpg) | [![A faded postal stamp frames the parcel](docs/hem-and-oak/postmark.jpg)](docs/hem-and-oak/postmark.jpg) |
+
+To try this on your own deck, ask Codex to vary one thing at a time.
+
+> Use $redesign-slides to show me three background options for my cover. Keep the artwork and text in place. Try each option on my busiest chart too, with the effect dialed down so the labels stay readable.
+
 ## Install
 
 For a fresh personal installation, use GitHub CLI with an account that has access to this repository.
@@ -59,7 +73,7 @@ The design decisions come from the instructions and the supplied deck. The Pytho
 
 The orange parcel introduces the brand on the cover and returns on the last slide, where the team proposes a delivery experiment. Both checkout versions show the same total. Highlighting the one new line makes it easy to spot exactly what the team wants to test.
 
-The screenshots show the original paper background from the skill test. In a separate lighting study, I added window shadows at full strength on the cover. The middle slides used **25%, 21% and 19%** opacity so the data stayed easy to read. The closing slide brought the light back to **38%**. Choose values that work with your artwork and text.
+For the window light version, I drew soft shadows across the wall and tabletop on a high-resolution canvas. I changed the angle where the surfaces meet and faded the shadows near the headline. The cover used full strength. The middle slides used **25%, 21% and 19%** opacity so the data stayed easy to read. The closing slide brought the light back to **38%**.
 
 The HTML test used a 1280 × 720 SVG view box on a centered 16:9 stage with a 2560 × 1440 background. The browser scales the entire composition by the smaller of the available width divided by 1280 and the available height divided by 720. At 1920 × 1080, the scale is 1.5. Text, charts and illustrations keep their relative positions.
 
