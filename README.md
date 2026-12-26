@@ -2,6 +2,28 @@
 
 A Codex skill for improving an existing presentation and explaining the changes on camera. It helps you decide what viewers should see first, which details belong together, and what to show next.
 
+## Hem & Oak · Before and after
+
+I ran `$redesign-slides` on a five-slide checkout review for Hem & Oak, a fictional home goods brand. The two versions use the same example data. Select any screenshot to see it at full size.
+
+| Before | After with `$redesign-slides` |
+| :---: | :---: |
+| [![Original cover with three dark metric cards](docs/hem-and-oak/cover-before.png)](docs/hem-and-oak/cover-before.png) | [![Redesigned cover with a branded orange parcel and the three metrics beneath the headline](docs/hem-and-oak/cover-after.jpg)](docs/hem-and-oak/cover-after.jpg) |
+| [![Survey with equal-sized cards for 22, 68 and 10 shoppers](docs/hem-and-oak/survey-before.png)](docs/hem-and-oak/survey-before.png) | [![Ranked chart showing 68 shoppers cited delivery cost, 22 cited account creation and 10 cited payment failure](docs/hem-and-oak/survey-after.jpg)](docs/hem-and-oak/survey-after.jpg) |
+
+**Try covering the numbers on the survey slide.** Can you still tell which reason came first? Each stripe on the right represents one shopper, so the length of the first row shows how much delivery cost stood out.
+
+<details>
+<summary>Compare the other three slides</summary>
+
+| Before | After with `$redesign-slides` |
+| :---: | :---: |
+| [![Checkout performance spread across a dashboard of cards](docs/hem-and-oak/performance-before.png)](docs/hem-and-oak/performance-before.png) | [![The 59% completion rate beside aligned quarterly figures showing more orders but lower completion](docs/hem-and-oak/performance-after.jpg)](docs/hem-and-oak/performance-after.jpg) |
+| [![Cart value table with three separate callouts below it](docs/hem-and-oak/cart-value-before.png)](docs/hem-and-oak/cart-value-before.png) | [![The highlighted row shows a six percentage point drop for carts between $50 and $74.99](docs/hem-and-oak/cart-value-after.jpg)](docs/hem-and-oak/cart-value-after.jpg) |
+| [![Two separate checkout panels for a proposed free delivery reminder test](docs/hem-and-oak/proposal-before.png)](docs/hem-and-oak/proposal-before.png) | [![Aligned checkout totals with the new message highlighted, Add $13 for free delivery](docs/hem-and-oak/proposal-after.jpg)](docs/hem-and-oak/proposal-after.jpg) |
+
+</details>
+
 ## Install
 
 For a fresh personal installation, use GitHub CLI with an account that has access to this repository.
@@ -31,13 +53,13 @@ I turned recurring design decisions into questions the agent can answer for each
 | [Slide inventory](scripts/slide_inventory.py) | Reads static text locally and flags possible changes to numbers and slide counts. |
 | [Agent settings](agents/openai.yaml) | Supplies the display name, short description and starter prompt for Codex. |
 
-The design decisions come from the instructions and the supplied deck. The Python helper only checks content. The repository contains the skill and its documentation. Bring your own slides, fonts and artwork.
+The design decisions come from the instructions and the supplied deck. The Python helper only checks content. The Hem & Oak screenshots illustrate one possible result. Bring your own slides, fonts and artwork.
 
-## Worked example
+## How the Hem & Oak example works
 
-Imagine a survey where 68 of 100 people choose delivery cost, 22 choose account creation and 10 choose payment failure. Three identical cards make those answers look equally important. Give each response one stripe of the same width, align the three rows at zero, then hide the numbers. Viewers can now see which answer leads. Reveal the counts and the finding last.
+The orange parcel introduces the brand on the cover and returns on the last slide, where the team proposes a delivery experiment. Both checkout versions show the same total. Highlighting the one new line makes it easy to spot exactly what the team wants to test.
 
-For a retail presentation, a parcel on a sunlit tabletop can introduce the topic. In the five-slide test, the cover used window shadows at full strength. The middle slides used **25%, 21% and 19%** opacity so the data stayed easy to read. The closing slide brought the light back to **38%**. These settings belong to this example. Choose new values against the actual artwork and text.
+The screenshots show the original paper background from the skill test. In a separate lighting study, I added window shadows at full strength on the cover. The middle slides used **25%, 21% and 19%** opacity so the data stayed easy to read. The closing slide brought the light back to **38%**. Choose values that work with your artwork and text.
 
 The HTML test used a 1280 × 720 SVG view box on a centered 16:9 stage with a 2560 × 1440 background. The browser scales the entire composition by the smaller of the available width divided by 1280 and the available height divided by 720. At 1920 × 1080, the scale is 1.5. Text, charts and illustrations keep their relative positions.
 
