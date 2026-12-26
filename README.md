@@ -1,6 +1,24 @@
 # Redesign Slides
 
-A Codex skill for improving an existing presentation and explaining the changes on camera. It helps you decide what viewers should see first, which details belong together, and what to show next.
+An agent skill for improving an existing presentation and explaining the changes on camera. It helps you decide what viewers should see first, which details belong together, and what to show next.
+
+## Install
+
+With [Node.js](https://nodejs.org/) and Git installed, open a terminal in your project folder and run
+
+```sh
+npx skills add erik-ksth/redesign-slides
+```
+
+Select your agent and **Project** when prompted. To use the skill across projects, choose **Global** instead or add `-g` to the command.
+
+```sh
+npx skills add erik-ksth/redesign-slides -g
+```
+
+Start a new session in Codex, Claude Code or Cursor, attach your slides, and ask your agent to use `redesign-slides`.
+
+[Update an existing install](#update) · [Try a prompt](#example-prompts) · [Browse releases](https://github.com/erik-ksth/redesign-slides/releases)
 
 ## Hem & Oak · Before and after
 
@@ -38,16 +56,28 @@ To try this on your own deck, ask Codex to vary one thing at a time.
 
 > Use $redesign-slides to show me three background options for my cover. Keep the artwork and text in place. Try each option on my busiest chart too, with the effect dialed down so the labels stay readable.
 
-## Install
+## Update
 
-For a fresh personal installation, use GitHub CLI with an account that has access to this repository.
+If you installed with `npx skills add`, check for updates from your project folder. This command leaves your files unchanged.
 
 ```sh
-mkdir -p "$HOME/.codex/skills"
-gh repo clone erik-ksth/redesign-slides "$HOME/.codex/skills/redesign-slides"
+npx skills check redesign-slides
 ```
 
-If you already have a copy there, compare your local changes before replacing it. Start a new Codex session, attach a presentation or give its path, and try one of these prompts.
+Save any local edits first. Pick the command that matches your installation to update only this skill.
+
+| Installation | Command |
+| --- | --- |
+| Current project | `npx skills update redesign-slides -p` |
+| Global | `npx skills update redesign-slides -g` |
+
+The [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-update) follows the repository's default branch for the commands above. For a fixed version, download the skill ZIP from [GitHub Releases](https://github.com/erik-ksth/redesign-slides/releases).
+
+If you used the earlier GitHub CLI instructions, run `git pull --ff-only` inside your cloned skill folder. For a manual ZIP installation, replace the folder with the new release after saving any edits.
+
+## Example prompts
+
+In Codex, try one of these prompts with a presentation attached or a path to your file.
 
 > Use $redesign-slides on review.html. Keep the five slides, numbers, and keyboard controls. Save the redesign separately. Show me three background options on the same cover and chart.
 
