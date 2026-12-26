@@ -1,0 +1,4 @@
+interface:
+  display_name: "Redesign Slides"
+  short_description: "Clarify dense slides and refine generic presentations"
+  default_prompt: "Use $redesign-slides to improve this deck’s hierarchy, group related ideas, and keep the facts, visual identity, and working animations intact."
