@@ -10,11 +10,20 @@ Use the existing runtime and keep the deck readable in a settled frame. Choose e
 - As a starting point, use eased entrances around 350–550 ms and exits around 180–300 ms with small offsets. A closing object may need longer. Reverse travel when navigating backward. Avoid two readable headlines competing during a change.
 - For HTML, isolate transforms on the right wrapper. Cancel stale animations and guard completion callbacks when users jump or press keys rapidly. Set inactive slides to hidden for accessibility. Respect reduced motion, render the final state for print and prevent a first-frame flash. Test forward, back, skip, replay, notes, overview, printing and any existing shortcuts.
 
-## Optional window light
+## Background techniques
 
-When a product needs a sense of place, try a dark or warm base, a directional gradient, softly separated pane shadows and a falloff toward the text. Clip the light at the wall and tabletop and change its angle at that join. Add a restrained contact shadow. Optional blurred foliage and static fine grain can soften the geometry. Use the same light direction on the subject.
+Start with the actual headline, artwork and chart positions. Reserve the space that needs even contrast, then use the remaining area to frame the subject. Choose from the cues in the deck. These examples can lead to different treatments even for the same topic.
 
-For a self-contained HTML deck, draw the surface once at high resolution on a canvas behind the content. Use a fixed seed for repeatable texture. Animate only a subtle, one-time change of position or opacity. Compare cover strength with a much weaker data-slide version. Check contrast after compositing. Reuse the same final artwork for slide backgrounds in other outputs and visually check its brightness and crop.
+| Cue | Cover treatment | Adaptation for a dense slide |
+| --- | --- | --- |
+| An object that belongs in a physical setting | Match the object's light direction. A soft window shadow can place a parcel on a table. A narrow reflection can reveal the edge of a dark object. | Keep the base tone and let the shadow fade before it reaches the text. |
+| Paper, fabric or packaging is part of the story | Borrow a fold, torn edge or fine grain from that material. Keep the strongest detail near the object. | Carry the material color through. Drop the texture if it interferes with small type. |
+| A distinctive architectural or graphic form | Extend one shape or angle from the artwork into the open space around it. | Confine the form to a margin. Avoid marks that resemble gridlines, bars or trend lines. |
+| A strong photograph, dense evidence or strict template | Use the photograph's negative space or a solid brand surface to frame the headline. | Keep the plotting area uniform and check the weakest data color against it. |
+
+For window light, soften the pane edges and let the light change angle at the join between wall and tabletop. Anchor the object with a contact shadow. Add blurred foliage only if it fits the setting. Match any shadows already present in the artwork.
+
+Keep the background on its own layer so its intensity can change without fading text or chart marks. For a self-contained HTML deck, CSS or SVG works for simple shapes. For complex textures, draw once on a high-resolution canvas with a fixed seed. Keep light still during reading. If animating an entrance, check the initial, moving and settled states and provide a static reduced-motion view. For exports, reuse the final artwork behind editable content and verify its crop and contrast.
 
 ## Formats
 

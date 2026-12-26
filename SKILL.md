@@ -1,6 +1,6 @@
 ---
 name: redesign-slides
-description: Redesign existing slides or build a polished presentation from supplied material, especially when the deck feels generic, AI-generated, text-heavy, hard to scan, or needs better grouping, data graphics, or entrance and exit animation. Use also for a slide makeover critique or a before-and-after design breakdown for video.
+description: Redesign existing slides or build a presentation from supplied material. Use for generic or crowded decks, slide backgrounds and lighting, visual hierarchy, data graphics, entrance and exit animations, slide critiques and before-and-after video breakdowns.
 ---
 
 # Redesign slides
@@ -23,6 +23,14 @@ Give the audience a clear way to recognize the topic, find the important evidenc
 5. **Use type deliberately.** Pair a distinctive, legible display face with plain body type and aligned tabular digits. Check actual glyphs in every language, intentional line breaks, fallback metrics and projection size. If asked for unusual type, explore the user's preferred source, such as Free Faces, and check the font publisher's embedding terms. Keep an established pairing when it works.
 6. **Build one subject-specific visual idea.** A folded page can introduce an education deck, then reappear as exam papers or lecture sheets. A retail bag can lead into paired receipts. Pick an object that explains this subject. Use depth, material and light sparingly and leave a quiet field for copy. Avoid copying either example into unrelated work.
 
+## Design the background by default
+
+For every new deck or visual redesign, choose and apply a background as part of the first draft, even when the user says only “redesign my slides.” Decide from the subject, audience, brand, existing artwork and reading density. Show alternatives only when the user wants to explore. Respect locked templates and explicit preferences. Keep unrelated edits and critiques within their original scope.
+
+- **Find a cue in the material.** Use the lighting in a product photo, a detail in the logo, the texture of an object or the geometry of a diagram. Choose one treatment that helps viewers understand the setting or find the focal point. A flat field can be the strongest choice for a busy photograph, a precise chart or a mandated brand color.
+- **Carry the idea across the deck.** Give the cover room for a distinct visual gesture. On interior slides, keep the palette and light direction consistent while moving detail away from copy. Soften or remove the effect behind tables, charts and captions. Let the closing slide echo the cover when it supports the takeaway.
+- **Check the result.** Compare the rendered cover and densest slide at full size and as thumbnails. If the background draws attention before the message, obscures small labels or looks like data, move it, soften it or simplify the surface. For material, lighting and export techniques, see [Motion, light and delivery](references/motion-and-output.md#background-techniques).
+
 ## Match the visual to the audience's question
 
 | Audience task | Treatment | Quick test |
@@ -33,7 +41,7 @@ Give the audience a clear way to recognize the topic, find the important evidenc
 | Learn a process | Pair a concrete example with a short sequence. Use branches for parallel services. | Can a viewer trace one real input to an outcome? |
 | Interpret research | Lead with the finding. Show the relevant comparison and mark comparable groups. Keep the full data available. | Separate baselines, subsets, forecasts and measured outcomes. Avoid inferring causation from a survey. |
 
-For animation, atmospheric backgrounds or cross-format output, read [motion-and-output.md](references/motion-and-output.md). For a tutorial, comparison video or staged transformation, read [breakdown.md](references/breakdown.md).
+For animation or cross-format output, read [motion-and-output.md](references/motion-and-output.md). For a tutorial, comparison video or staged transformation, read [breakdown.md](references/breakdown.md).
 
 ## Verify and hand off
 

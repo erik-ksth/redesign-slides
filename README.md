@@ -2,6 +2,10 @@
 
 An agent skill for improving an existing presentation and explaining the changes on camera. It helps you decide what viewers should see first, which details belong together, and what to show next.
 
+**New in [v1.1.0](https://github.com/erik-ksth/redesign-slides/releases/tag/v1.1.0) · Automatic background design**
+
+Just ask “Redesign my slides.” The skill now chooses a background for the first draft using your subject, brand and artwork. A retail cover might use soft window light, while a financial chart might keep a solid background so every label stays clear. You can still specify a look or ask to keep your existing background.
+
 ## Install
 
 With [Node.js](https://nodejs.org/) and Git installed, open a terminal in your project folder and run
@@ -52,7 +56,7 @@ I kept the parcel, type and layout fixed and tried three alternatives to the pap
 | **Torn kraft** | **Postmark** |
 | [![A torn paper edge exposes corrugated cardboard behind the parcel](docs/hem-and-oak/torn-kraft.jpg)](docs/hem-and-oak/torn-kraft.jpg) | [![A faded postal stamp frames the parcel](docs/hem-and-oak/postmark.jpg)](docs/hem-and-oak/postmark.jpg) |
 
-To try this on your own deck, ask Codex to vary one thing at a time.
+These are examples from the original design study. By default, the skill chooses one direction and adjusts it across the deck. To compare alternatives yourself, try this prompt.
 
 > Use $redesign-slides to show me three background options for my cover. Keep the artwork and text in place. Try each option on my busiest chart too, with the effect dialed down so the labels stay readable.
 
@@ -79,7 +83,9 @@ If you used the earlier GitHub CLI instructions, run `git pull --ff-only` inside
 
 In Codex, try one of these prompts with a presentation attached or a path to your file.
 
-> Use $redesign-slides on review.html. Keep the five slides, numbers, and keyboard controls. Save the redesign separately. Show me three background options on the same cover and chart.
+> Use $redesign-slides to redesign review.html. Keep the five slides, numbers, and keyboard controls. Save the redesign separately.
+
+> Use $redesign-slides to refresh this board report. Keep the approved white background and logo on every slide.
 
 > Use $redesign-slides to critique the survey slide in report.pptx. Explain what a viewer can tell with the numbers hidden. Leave the file unchanged.
 
@@ -91,8 +97,8 @@ I turned recurring design decisions into questions the agent can answer for each
 
 | File | Role |
 | --- | --- |
-| [SKILL.md](SKILL.md) | Guides the initial review, copy edits, grouping, typography, color, visual evidence and final checks. |
-| [Motion and output](references/motion-and-output.md) | Covers staged entrances, exits, lighting, reduced motion and differences between HTML, PowerPoint and stills. |
+| [SKILL.md](SKILL.md) | Guides the initial review, automatic background choice, copy edits, grouping, typography, color, visual evidence and final checks. |
+| [Motion and output](references/motion-and-output.md) | Covers lighting, materials, staged entrances and exits, reduced motion and differences between HTML, PowerPoint and stills. |
 | [Video breakdown](references/breakdown.md) | Gives a sequence for revealing one change at a time and testing whether it helps. |
 | [Slide inventory](scripts/slide_inventory.py) | Reads static text locally and flags possible changes to numbers and slide counts. |
 | [Agent settings](agents/openai.yaml) | Supplies the display name, short description and starter prompt for Codex. |
